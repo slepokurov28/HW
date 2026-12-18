@@ -1,0 +1,103 @@
+lake_name,countries,area_km2,max_depth_m,elevation_m,continent,area_log10,source_url,collected_at
+Kaspisches Meer,"Aserbaidschan , Russland , Kasachstan , Turkmenistan , Iran",386400.0,995.0,-28.0,Европа и Азия,5.5870371177434555,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Oberer See,"USA , Kanada",82414.0,405.0,184.0,Северная Америка,4.916000993326847,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Victoriasee,"Kenia , Tansania , Uganda",68894.0,84.0,1135.0,Африка,4.838181400712319,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Huronsee,"USA , Kanada",59596.0,229.0,176.0,Северная Америка,4.775217111481432,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Michigansee,USA,58016.0,282.0,176.0,Северная Америка,4.763547782415414,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tanganjikasee,"Tansania , DR Kongo , Sambia , Burundi",32893.0,1470.0,782.0,Африка,4.517103485037208,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Baikalsee,Russland,31722.0,1642.0,455.0,Азия,4.501360560788755,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Großer Bärensee,Kanada,31328.0,446.0,156.0,Северная Америка,4.495932670123044,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Malawisee,"Malawi , Mosambik , Tansania",29600.0,706.0,474.0,Африка,4.471291711058939,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Großer Sklavensee,Kanada,28568.0,614.0,156.0,Северная Америка,4.4558798371847255,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Eriesee,"USA , Kanada",25719.0,64.0,174.0,Северная Америка,4.410254078446397,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Winnipegsee,Kanada,24387.0,18.0,218.0,Северная Америка,4.387158378272713,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Ontariosee,"USA , Kanada",19477.0,244.0,75.0,Северная Америка,4.289522064258166,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Ladogasee,Russland,17700.0,230.0,4.0,Европа,4.247973266361806,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Balchaschsee,Kasachstan,16996.0,26.0,342.0,Азия,4.230346722417477,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Wostoksee,Antarktis,15690.0,1000.0,-280.0,Антарктида,4.195622943586937,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Onegasee,Russland,9894.0,120.0,33.0,Европа,3.9953719060281623,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Titicacasee,"Bolivien , Peru",8372.0,281.0,3812.0,Южная Америка,3.922829219666649,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Nicaraguasee,Nicaragua,8264.0,26.0,31.0,Северная Америка,3.917190308511564,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Athabascasee,Kanada,7935.0,243.0,213.0,Северная Америка,3.899546931090867,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Reindeer Lake,Kanada,6650.0,337.0,337.0,Северная Америка,3.8228216453031045,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Turkanasee,"Kenia , Äthiopien",6405.0,109.0,375.0,Африка,3.806519134080705,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Yssykköl,Kirgisistan,6236.0,668.0,1607.0,Азия,3.794906106516804,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Vänern,Schweden,5648.0,106.0,44.0,Европа,3.7518946880437474,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Nettilling Lake,Kanada,5542.0,132.0,30.0,Северная Америка,3.743666521446213,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Winnipegosis,Kanada,5374.0,18.0,254.0,Северная Америка,3.7302976620971497,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Albertsee,"Uganda , DR Kongo",5347.0,58.0,619.0,Африка,3.728110184100341,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Urmiasee,Iran,5180.0,16.0,1280.0,Азия,3.714329759745233,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Mwerusee,"Sambia , DR Kongo",5120.0,27.0,931.0,Африка,3.709269960975831,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Nipigon,Kanada,4848.0,165.0,260.0,Северная Америка,3.68556261115823,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Manitoba,Kanada,4624.0,7.0,247.0,Северная Америка,3.665017825412473,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Taimyrsee,Russland,4560.0,26.0,6.0,Азия,3.658964842664435,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Qinghaisee,Volksrepublik China,4489.0,27.0,3194.0,Азия,3.652149605401653,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake of the Woods,"Kanada , USA",4390.0,64.0,322.0,Северная Америка,3.6424645202421213,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Saimaa,Finnland,4377.0,85.0,76.0,Европа,3.641176546613114,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Chankasee,"Russland , Volksrepublik China",4070.0,10.6,68.0,Азия,3.60959440922522,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Dubawnt,Kanada,3833.0,,236.0,Северная Америка,3.5835388192543522,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Vansee,Türkei,3713.0,457.0,1648.0,Азия,3.569724949226159,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tanasee,Äthiopien,3628.0,14.0,1786.0,Африка,3.5596672783880576,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Peipussee,"Estland , Russland",3555.0,14.0,30.0,Европа,3.550839605065785,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Westlicher Aralsee,"Kasachstan , Usbekistan",3500.0,40.0,29.0,Азия,3.5440680443502757,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Uws Nuur,Mongolei,3341.0,20.0,753.0,Азия,3.523876475638131,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Nördlicher Aralsee,Kasachstan,3300.0,42.0,42.0,Азия,3.5185139398778875,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Amadjuak Lake,Kanada,3115.0,,113.0,Северная Америка,3.4934580509951885,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Kiwusee,"DR Kongo , Ruanda",2693.0,450.0,1462.0,Африка,3.4302363534115106,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Wollaston Lake,Kanada,2681.0,71.0,398.0,Северная Америка,3.4282968139828798,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Alaköl,Kasachstan,2650.0,54.0,347.0,Азия,3.423245873936808,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Iliamna Lake,USA,2622.0,301.0,14.0,Северная Америка,3.4186326873540653,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Chöwsgöl Nuur,Mongolei,2620.0,262.0,1624.0,Азия,3.4183012913197452,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac Mistassini,Kanada,2335.0,180.0,372.0,Северная Америка,3.368286884902131,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Eduardsee,"DR Kongo , Uganda",2325.0,112.0,920.0,Африка,3.3664229572259727,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Hulun Nur,Volksrepublik China,2315.0,9.0,539.0,Азия,3.364550995353972,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Nueltin Lake,Kanada,2279.0,,278.0,Северная Америка,3.3577443251803754,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tai Hu,Volksrepublik China,2253.0,4.8,0.0,Азия,3.3527611917238307,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Southern Indian Lake,Kanada,2247.0,30.0,254.0,Северная Америка,3.351603072419129,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+90-Grad-Ost-See,Antarktis,2000.0,900.0,,Антарктида,3.3010299956639813,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Hongze Hu,Volksrepublik China,1960.0,,15.0,Азия,3.292256071356476,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Vättern,Schweden,1893.0,119.0,88.0,Европа,3.277150613963797,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Okeechobee,USA,1890.0,4.0,4.0,Северная Америка,3.2764618041732443,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Baker Lake,Kanada,1887.0,,2.0,Северная Америка,3.2757719001649312,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Nam Co,Volksrepublik China,1870.0,33.0,4718.0,Азия,3.271841606536499,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lago Buenos Aires,"Chile , Argentinien",1850.0,590.0,217.0,Южная Америка,3.2671717284030137,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac la Martre,Kanada,1776.0,,265.0,Северная Америка,3.249442961442582,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Kyogasee,Uganda,1720.0,5.7,1033.0,Африка,3.2355284469075487,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac Seul,Kanada,1657.0,47.0,357.0,Северная Америка,3.219322508419337,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Sêrling Co,Volksrepublik China,1640.0,33.0,4530.0,Азия,3.214843848047698,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Sowetskajasee,Antarktis,1600.0,900.0,1120.0,Антарктида,3.2041199826559246,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tengis Ozero,Kasachstan,1590.0,8.0,305.0,Азия,3.2013971243204513,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Char Us Nuur,Mongolei,1578.0,4.5,1157.0,Азия,3.1981069988734014,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tuz Gölü,Türkei,1500.0,2.0,925.0,Азия,3.1760912590556813,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lago Argentino,Argentinien,1466.0,500.0,187.0,Южная Америка,3.166133970305109,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Yathkyed Lake,Kanada,1449.0,,140.0,Северная Америка,3.1610683854711747,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Claire,Kanada,1436.0,2.0,213.0,Северная Америка,3.1571544399062814,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Cree Lake,Kanada,1434.0,60.0,487.0,Северная Америка,3.1565491513317814,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac la Ronge,Kanada,1413.0,42.0,364.0,Северная Америка,3.1501421618485588,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Chjargas Nuur,Mongolei,1407.0,80.0,1028.0,Азия,3.1482940974347455,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac à l’Eau Claire,Kanada,1383.0,178.0,241.0,Северная Америка,3.1408221801093106,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Cedar Lake,Kanada,1353.0,10.0,253.0,Северная Америка,3.131297796597623,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Kasba Lake,Kanada,1341.0,,336.0,Северная Америка,3.127428777851599,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Poopósee,Bolivien,1340.0,5.0,3686.0,Южная Америка,3.1271047983648077,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Sewansee,Armenien,1272.0,79.7,1900.0,Азия,3.104487111312395,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac Bienville,Kanada,1249.0,,426.0,Северная Америка,3.0965624383741357,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Island Lake,Kanada,1223.0,59.4,227.0,Северная Америка,3.0874264570362855,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Chilwasee,"Malawi , Mosambik",1218.0,2.0,627.0,Африка,3.0856472882968564,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Becharof Lake,USA,1173.0,180.0,4.0,Северная Америка,3.0692980121155293,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Kleiner Sklavensee,Kanada,1168.0,20.5,577.0,Северная Америка,3.0674428427763805,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Gods Lake,Kanada,1151.0,75.3,181.0,Северная Америка,3.0610753236297916,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Abajasee,Äthiopien,1150.0,24.0,1285.0,Африка,3.060697840353612,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Tobasee,Indonesien,1146.0,505.0,904.0,Азия,3.059184617631371,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Mälaren,Schweden,1140.0,66.0,0.0,Европа,3.0569048513364727,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Champlain,"USA , Kanada",1139.0,121.0,30.0,Северная Америка,3.0565237240791006,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Beloje Ozero,Russland,1125.0,33.0,113.0,Европа,3.0511525224473814,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake St. Clair,"Kanada , USA",1114.0,8.2,175.0,Северная Америка,3.04688519083771,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Chapalasee,Mexiko,1112.0,12.0,1520.0,Северная Америка,3.0461047872460387,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lake Aberdeen,Kanada,1100.0,,80.0,Северная Америка,3.041392685158225,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Napaktulik Lake,Kanada,1080.0,,381.0,Северная Америка,3.03342375548695,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Päijänne,Finnland,1080.0,95.0,78.0,Европа,3.03342375548695,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+MacKay Lake,Kanada,1061.0,,431.0,Северная Америка,3.025715383901341,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Managuasee,Nicaragua,1049.0,20.0,39.0,Северная Америка,3.020775488193558,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Inarisee,Finnland,1040.0,92.0,118.0,Европа,3.0170333392987803,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lago O’Higgins/ Lago San Martín,"Chile , Argentinien",1013.0,836.0,250.0,Южная Америка,3.0056094453602804,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00
+Lac St. Jean,Kanada,1003.0,63.0,98.0,Северная Америка,3.0013009330204183,https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen,2026-12-18T12:18:41+03:00

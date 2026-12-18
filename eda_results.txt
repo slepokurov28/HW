@@ -1,0 +1,113 @@
+Размер: (102, 9)
+      lake_name                                                   countries  area_km2  max_depth_m  elevation_m        continent  area_log10                                                     source_url              collected_at
+Kaspisches Meer Aserbaidschan , Russland , Kasachstan , Turkmenistan , Iran  386400.0        995.0        -28.0    Европа и Азия    5.587037 https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen 2026-12-18 12:18:41+03:00
+     Oberer See                                                USA , Kanada   82414.0        405.0        184.0 Северная Америка    4.916001 https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen 2026-12-18 12:18:41+03:00
+    Victoriasee                                   Kenia , Tansania , Uganda   68894.0         84.0       1135.0           Африка    4.838181 https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen 2026-12-18 12:18:41+03:00
+       Huronsee                                                USA , Kanada   59596.0        229.0        176.0 Северная Америка    4.775217 https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen 2026-12-18 12:18:41+03:00
+    Michigansee                                                         USA   58016.0        282.0        176.0 Северная Америка    4.763548 https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Seen 2026-12-18 12:18:41+03:00
+<class 'pandas.DataFrame'>
+RangeIndex: 102 entries, 0 to 101
+Data columns (total 9 columns):
+ #   Column        Non-Null Count  Dtype                    
+---  ------        --------------  -----                    
+ 0   lake_name     102 non-null    str                      
+ 1   countries     102 non-null    str                      
+ 2   area_km2      102 non-null    float64                  
+ 3   max_depth_m   90 non-null     float64                  
+ 4   elevation_m   101 non-null    float64                  
+ 5   continent     102 non-null    category                 
+ 6   area_log10    102 non-null    float64                  
+ 7   source_url    102 non-null    str                      
+ 8   collected_at  102 non-null    datetime64[us, UTC+03:00]
+dtypes: category(1), datetime64[us, UTC+03:00](1), float64(4), str(3)
+memory usage: 6.7 KB
+              Пропуски  Доля, %
+lake_name            0     0.00
+countries            0     0.00
+area_km2             0     0.00
+max_depth_m         12    11.76
+elevation_m          1     0.98
+continent            0     0.00
+area_log10           0     0.00
+source_url           0     0.00
+collected_at         0     0.00
+Полные повторы: 0
+Повторы названий: 0
+Постоянные столбцы: ['source_url', 'collected_at']
+area_km2 неположительных значений: 0
+max_depth_m неположительных значений: 0
+Пропуски исключаются только из расчётов, где нужно это поле.
+             count      mean       std     min      25%      50%      75%        max  skew
+area_km2     102.0  11440.87  40130.06  1003.0  1389.00  2320.00  5367.25  386400.00  8.35
+max_depth_m   90.0    209.52    320.52     2.0    21.38    68.50   243.75    1642.00  2.43
+elevation_m  101.0    593.05    916.02  -280.0    88.00   254.00   627.00    4718.00  2.85
+area_log10   102.0      3.54      0.53     3.0     3.14     3.37     3.73       5.59  1.41
+              lake_name countries         continent
+count               102       102               102
+unique              102        37                 7
+top     Kaspisches Meer    Kanada  Северная Америка
+freq                  1        33                47
+continent
+Северная Америка    47
+Азия                24
+Африка              12
+Европа              10
+Южная Америка        5
+Антарктида           3
+Европа и Азия        1
+Name: count, dtype: int64
+IQR выбросов: 16
+        lake_name  area_km2
+  Kaspisches Meer  386400.0
+       Oberer See   82414.0
+      Victoriasee   68894.0
+         Huronsee   59596.0
+      Michigansee   58016.0
+    Tanganjikasee   32893.0
+        Baikalsee   31722.0
+  Großer Bärensee   31328.0
+        Malawisee   29600.0
+Großer Sklavensee   28568.0
+          Eriesee   25719.0
+      Winnipegsee   24387.0
+       Ontariosee   19477.0
+        Ladogasee   17700.0
+     Balchaschsee   16996.0
+        Wostoksee   15690.0
+|Z| > 3 выбросов: 1
+      lake_name  area_km2
+Kaspisches Meer  386400.0
+Крупнейшие озёра оставлены: большая площадь сама по себе не ошибка.
+Спирмен:
+             area_km2  max_depth_m  elevation_m
+area_km2        1.000        0.341       -0.070
+max_depth_m     0.341        1.000       -0.101
+elevation_m    -0.070       -0.101        1.000
+Пар площадь и глубина: 90
+                 area_km2                      max_depth_m                elevation_m                
+                    count       mean    median       count    mean median       count     mean median
+continent                                                                                            
+Азия                   24    4621.17    2635.0          23  176.07   33.0          24  1142.33  828.5
+Антарктида              3    6430.00    2000.0           3  933.33  900.0           2   420.00  420.0
+Африка                 12   13416.08    4374.0          12  255.14   71.0          12   952.42  925.5
+Европа                 10    4745.20    2724.0          10   96.00   93.5          10    58.40   60.0
+Европа и Азия           1  386400.00  386400.0           1  995.00  995.0           1   -28.00  -28.0
+Северная Америка       47    9103.94    1890.0          36  132.73   64.0          47   244.79  218.0
+Южная Америка           5    2808.20    1466.0           5  442.40  500.0           5  1630.40  250.0
+elevation_m       False  True 
+continent                     
+Азия                 14     10
+Антарктида            1      1
+Африка                7      5
+Европа               10      0
+Европа и Азия         1      0
+Северная Америка     46      1
+Южная Америка         3      2
+Выше 1000 м медианная глубина больше max_depth_m
+> 1000 м: 33.00 (n=19)
+≤ 1000 м: 68.50 (n=70)
+В выборке не подтверждается
+Выше 1000 м медианная площадь меньше area_km2
+> 1000 м: 1870.00 (n=19)
+≤ 1000 м: 2330.00 (n=82)
+В выборке подтверждается
